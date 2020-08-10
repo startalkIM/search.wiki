@@ -7,3 +7,5 @@ sudo yum install python-devel
 pip install --upgrade pip
 之后重试pip3 install python-Levenshtein
 
+2.关于ModuleNotFoundError: No module named '_ctypes'
+sudo yum -y install libffi-devel
